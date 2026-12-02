@@ -41,6 +41,18 @@ I'm a **Backend Developer at SilverLandTech** and a **Computer Science student a
 
 ---
 
+# 🎓 Training & Programs
+
+### Africa to Silicon Valley (A2SV)
+**Software Engineering & DSA Trainee**
+
+- 💡 **Data Structures & Algorithms:** Mastering core computer science concepts, including Graph Theory, Dynamic Programming, Trees, Heaps, Two Pointers, and Binary Search.
+- 🧩 **Competitive Programming:** Solving complex algorithmic problems under time constraints to improve problem-solving speed and code performance.
+- 🤝 **Peer Code Reviews & System Design:** Conducting technical code reviews, analyzing time and space complexity (`O(n)`, `O(log n)`), and applying clean code practices.
+- ⚡ **Soft Skills & Technical Interviews:** Preparing for rigorous technical interviews through mock coding rounds and behavioral sessions.
+
+---
+
 # 🛠️ Tech Stack
 
 ### Backend
