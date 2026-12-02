@@ -79,10 +79,15 @@ A personal portfolio with a React frontend and a FastAPI backend connected to Su
 
 `React` `TypeScript` `FastAPI` `Supabase` · [**Live →**](https://goslish.vercel.app) · [**Repo →**](https://github.com/Tech2024ish/portfolio-website)
 
-### 🏫 School Management System
-A full-stack Java application for managing students, teachers, attendance, courses, and reports.
+### 💼 Job Board Platform API
+A production-oriented job board backend built during the CodeAlpha Backend Development Internship, covering the full hiring flow from job posting to interviews.
 
-`Java` `Hibernate` `JSF` `MySQL` · [**Repo →**](https://github.com/Tech2024ish/school-management-system)
+- Django modular monolith with versioned REST endpoints (`/api/v1`) and clear domain boundaries
+- Candidate/employer profiles, applications, hiring pipeline, interviews, job alerts, and resume management
+- Explicit service transactions with **PostgreSQL row locking** for concurrency-sensitive workflows
+- Quality tooling: **pytest**, **Ruff**, **mypy**, and **Docker Compose** for development
+
+`Python` `Django REST Framework` `PostgreSQL` `JWT` `Docker` · [**Repo →**](https://github.com/Tech2024ish/CodeAlpha_JobBoardPlatform)
 
 ---
 
