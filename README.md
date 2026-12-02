@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Jean Claude Ishimwe</h1>
 
 <h3 align="center">
-Backend Developer @ SilverLandTech • Computer Science Student @ University of Rwanda
+Backend Developer @ SilverLandTech • A2SV Trainee • Computer Science @ University of Rwanda
 </h3>
 
 <p align="center">
-Passionate about building reliable, scalable backend systems and solving real-world problems through software.
+I build reliable, scalable backend systems with Python, FastAPI, Java, and PostgreSQL.
 </p>
 
 <p align="center">
@@ -28,20 +28,19 @@ Passionate about building reliable, scalable backend systems and solving real-wo
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a **Backend Developer at SilverLandTech** and a **Computer Science student at the University of Rwanda** passionate about building scalable backend systems and solving real-world problems.
+Backend developer and Computer Science student focused on designing clean APIs, solid data models, and systems that hold up in production.
 
 - 💼 Backend Developer at **SilverLandTech**
-- 🎓 B.Sc. Computer Science — University of Rwanda
-- 🔭 Building backend applications with **Python, FastAPI, Java, PostgreSQL, and REST APIs**
-- 🌱 Currently learning **System Design, Spring Boot, Docker, and Cloud Technologies**
-- 🤝 Open to Backend Software Engineering internships, graduate programs, and entry-level opportunities
-- ⚡ Passionate about Backend Engineering, AI, and Open Source
+- 🎓 Software Engineering & DSA Trainee at **Africa to Silicon Valley (A2SV)**
+- 🎓 B.Sc. Computer Science — **University of Rwanda**
+- 🌱 Currently deepening my skills in **System Design, Spring Boot, Docker, and Cloud**
+- 🤝 Open to **Backend Software Engineering internships, graduate programs, and entry-level roles**
 
 ---
 
-# 🎓 Training & Programs
+## 🎓 Training & Programs
 
 ### Africa to Silicon Valley (A2SV)
 **Software Engineering & DSA Trainee**
@@ -51,86 +50,58 @@ I'm a **Backend Developer at SilverLandTech** and a **Computer Science student a
 - 🤝 **Peer Code Reviews & System Design:** Conducting technical code reviews, analyzing time and space complexity (`O(n)`, `O(log n)`), and applying clean code practices.
 - ⚡ **Soft Skills & Technical Interviews:** Preparing for rigorous technical interviews through mock coding rounds and behavioral sessions.
 
----
+🧩 **LeetCode:** 232+ problems solved (128 Medium) · 100 Days Badge 2026 · [**Profile →**](https://leetcode.com/u/Goslish/)
 
-# 🛠️ Tech Stack
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,fastapi,java,postgresql,mysql" />
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,js,html,css" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
-</p>
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Tech2024ish&theme=tokyonight&hide_border=true"/>
-
-</p>
+📂 **DSA implementations:** [Data-Structures-and-Algorithms](https://github.com/Tech2024ish/Data-Structures-and-Algorithms)
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-## 🏫 School Management System
+### 🧠 MOSAIC — Supply-Chain Decision Intelligence
+A decision-intelligence platform for mid-market distributors, starting with African distribution businesses. It sits on top of existing ERP, inventory, accounting, and POS systems to explain what is happening and what the business should do next.
 
+- Modular-monolith **FastAPI** backend with **PostgreSQL** persistence and migrations
+- Versioned REST API (`/api/v1`) with health checks and automated quality checks
+- Containerized development environment with **Docker Compose**
+
+`Python` `FastAPI` `PostgreSQL` `Docker` `React` · [**Repo →**](https://github.com/Tech2024ish/mosaic)
+
+### 🏢 BuzHub — Business Hub Platform
+Backend development for a business ecosystem platform, built as part of a team.
+
+- **100+ commits** contributed to the main project repository
+
+`TypeScript` `PostgreSQL` `REST APIs` · [**Repo →**](https://github.com/smajyambere/BuzHub)
+
+### 🌐 Portfolio Website
+A personal portfolio with a React frontend and a FastAPI backend connected to Supabase, featuring projects, skills, and a working contact form.
+
+`React` `TypeScript` `FastAPI` `Supabase` · [**Live →**](https://goslish.vercel.app) · [**Repo →**](https://github.com/Tech2024ish/portfolio-website)
+
+### 🏫 School Management System
 A full-stack Java application for managing students, teachers, attendance, courses, and reports.
 
-**Tech Stack**
-
-- Java
-- Hibernate
-- JSF
-- MySQL
+`Java` `Hibernate` `JSF` `MySQL` · [**Repo →**](https://github.com/Tech2024ish/school-management-system)
 
 ---
 
-## 🚀 BuzHub Platform
+## 🛠️ Tech Stack
 
-Backend development for a business ecosystem platform.
+**Backend**
 
-**Tech Stack**
+<img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,postgresql,mysql" />
 
-- FastAPI
-- PostgreSQL
-- REST APIs
+**Frontend**
 
----
+<img src="https://skillicons.dev/icons?i=react,ts,js,html,css" />
 
-## 🌐 Portfolio Website
+**Tools & DevOps**
 
-My personal portfolio showcasing projects, skills, and professional experience.
-
-**Tech Stack**
-
-- React
-- FastAPI
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
 
 ---
-
-# 📈 Current Focus
-
-- Backend Engineering
-- System Design
-- Cloud Computing
-- AI-powered Applications
-- Open Source
 
 <p align="center">
-
-⭐ Thanks for visiting my profile! I'm always excited to connect, collaborate, and build impactful software.
-
+⭐ Thanks for visiting! I'm always happy to connect, collaborate, and build impactful software.
 </p>
