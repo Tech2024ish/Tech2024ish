@@ -107,6 +107,14 @@ A production-oriented job board backend built during the CodeAlpha Backend Devel
 
 ---
 
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Tech2024ish&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
 <p align="center">
 ⭐ Thanks for visiting! I'm always happy to connect, collaborate, and build impactful software.
 </p>
